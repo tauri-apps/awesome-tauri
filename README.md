@@ -126,7 +126,7 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 - [taurpc](https://github.com/MatsDK/TauRPC) ![v2] - Typesafe IPC wrapper for Tauri commands and events.
 
 ## Integrations
-
+- [DeskNotes](https://github.com/imamhossain-bd/deskNotes) ![v2] - Lightweight, local-first floating sticky notes, checklists, and reminders desktop app for Windows and Linux.
 - [Astrodon](https://github.com/astrodon/astrodon) ![v1] - Make Tauri desktop apps with Deno.
 - [axios-tauri-adapter](https://git.kaki87.net/KaKi87/axios-tauri-adapter) ![v1] - `axios` adapter for the `@tauri-apps/api/http` module.
 - [axios-tauri-api-adapter](https://github.com/persiliao/axios-tauri-api-adapter) ![v2] - Makes it easy to use Axios in Tauri, `axios` adapter for the `@tauri-apps/api/http` module.
