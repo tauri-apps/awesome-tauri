@@ -35,6 +35,7 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 - [How to use local SQLite database with Tauri and Rust](https://blog.moonguard.dev/how-to-use-local-sqlite-database-with-tauri) ![v1] - Guide to setup and use SQLite database with Tauri and Rust.
 - [Managing State in Desktop Applications with Rust and Tauri](https://blog.moonguard.dev/manage-state-with-tauri) ![v1] - How to share and manage any kind of state globally in Tauri apps.
 - [Setting up Actix Web in a Tauri App](https://blog.moonguard.dev/setting-up-actix-in-tauri) ![v1] - How to setup a HTTP server with Tauri and Actix Web.
+- [Sub-2ms Local Search Across 10,000 Notes: SQLite FTS5, WAL Mode, and Encrypted Vault Isolation](https://anan.lat/blog/sqlite-fts5-sub-2ms-full-text-search-rust-tauri) ![v2] - Benchmarks SQLite FTS5 prefix indexing with `rusqlite`, WAL mode tuning, and isolating AES-256-GCM encrypted rows from inverted indices.
 - [Tauri's async process](https://rfdonnelly.github.io/posts/tauri-async-rust-process/) ![v1] - Rob Donnelly dives deep into Async with Tauri.
 
 ## Templates
