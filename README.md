@@ -41,6 +41,7 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 
 - [angular-tauri](https://github.com/maximegris/angular-tauri) ![v2] - Angular with Typescript, SASS, and Hot Reload.
 - [create-tauri-react](https://github.com/MrLightful/create-tauri-react) ![v2] - Well-architected template for Vite, React, and Tailwind CSS.
+- [Desktop App Kit](https://vipertecpro.com/products/tauri-desktop-kit) ![closed source] ![paid] ![v2] - Offline licence keys, free trials, licence-gated updates and a Laravel licence server around a React, Vue or Svelte demo app.
 - [nuxtor](https://github.com/NicolaSpadari/nuxtor) ![v2] - Nuxt 4 + Tauri 2 + TailwindCSS v4, a starter template for building desktop apps.
 - [oxide-dock](https://github.com/fridzema/oxide-dock) ![v2] - Vue 3 with Vite, Tailwind CSS, typed Rust bridge, Vitest, Playwright, coverage-gated Rust tests, and automated cross-platform releases via `release-please`.
 - [rust-full-stack-with-authentication-template](https://github.com/sollambert/rust-full-stack-with-auth-template) ![v1] - Yew, Tailwind CSS, Tauri, Axum, Sqlx - Starter template for full stack applications with built-in authentication.
