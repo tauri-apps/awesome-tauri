@@ -128,6 +128,7 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 ## Integrations
 
 - [Astrodon](https://github.com/astrodon/astrodon) ![v1] - Make Tauri desktop apps with Deno.
+- [RustSec Advisory DB MCP](https://www.mcpstamp.com/free-servers/rustsec-advisory-db-mcp/) - Open MCP server for checking Rust crate advisories in Tauri backends.
 - [axios-tauri-adapter](https://git.kaki87.net/KaKi87/axios-tauri-adapter) ![v1] - `axios` adapter for the `@tauri-apps/api/http` module.
 - [axios-tauri-api-adapter](https://github.com/persiliao/axios-tauri-api-adapter) ![v2] - Makes it easy to use Axios in Tauri, `axios` adapter for the `@tauri-apps/api/http` module.
 - [Deno in Tauri](https://github.com/typed-sigterm/deno-in-tauri) ![v2] - Run JS/TS code with Deno Core Engine, in Tauri apps.
