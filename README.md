@@ -133,6 +133,7 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 - [Deno in Tauri](https://github.com/typed-sigterm/deno-in-tauri) ![v2] - Run JS/TS code with Deno Core Engine, in Tauri apps.
 - [faynosync-update-server](https://github.com/ku9nov/faynoSync) ![v2] - Self-hosted Dynamic Update Server with statistics, supporting Tauri and other platforms. Flexible features for seamless app updates and insights.
 - [kkrpc](https://github.com/kunkunsh/kkrpc) ![v2] - Seamless RPC communication between a Tauri app and node/deno/bun processes.
+- [Nativella](https://github.com/lyrixx/nativella) ![v2] - Run Symfony, Laravel or plain PHP apps as Tauri desktop and mobile apps, with PHP embedded in the app process.
 - [ngx-tauri](https://codeberg.org/crapsilon/ngx-tauri) ![v1] - Small lib to wrap around functions from tauri modules, to integrate easier with Angular.
 - [svelte-tauri-filedrop](https://github.com/probablykasper/svelte-tauri-filedrop) ![v2] - File drop handling component for Svelte.
 - [Tauri Specta](https://github.com/oscartbeaumont/tauri-specta) ![v2] - Completely typesafe Tauri commands.
